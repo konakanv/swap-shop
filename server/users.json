@@ -1,0 +1,14 @@
+[
+  {
+    "email": "alice@college.edu",
+    "password": "alice123",
+    "name": "Alice Johnson",
+    "role": "student"
+  },
+  {
+    "email": "prof.bob@college.edu",
+    "password": "bob456",
+    "name": "Prof. Bob Smith",
+    "role": "faculty"
+  }
+]
